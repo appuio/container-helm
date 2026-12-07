@@ -1,7 +1,7 @@
 FROM docker.io/library/alpine:3.24
 
 # renovate: datasource=github-releases depName=helm/helm
-ENV HELM_VERSION=v3.22.1
+ENV HELM_VERSION=v3.22.2
 # renovate: datasource=github-releases depName=helmfile/helmfile
 ENV HELMFILE_VERSION=v1.8.7
 # renovate: datasource=github-releases depName=mozilla/sops
